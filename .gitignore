@@ -1,6 +1,6 @@
 .orgids
 out/
-private
 private/
+private/work/
 .foam/templates/*-private-note.md
 .vscode/settings.json
